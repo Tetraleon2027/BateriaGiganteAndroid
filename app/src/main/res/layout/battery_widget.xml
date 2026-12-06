@@ -47,4 +47,20 @@
         android:text="Consultando batería…"
         android:textColor="#D8DEE8"
         android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/widget_refresh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="9dp"
+        android:background="@drawable/widget_refresh_background"
+        android:text="ACTUALIZAR AHORA"
+        android:textColor="#10251C"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:contentDescription="Actualizar porcentaje de batería" />
+
 </LinearLayout>
