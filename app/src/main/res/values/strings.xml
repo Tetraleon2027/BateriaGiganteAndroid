@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Batería Gigante</string>
+    <string name="widget_description">Porcentaje de batería grande y fácil de leer</string>
+</resources>
